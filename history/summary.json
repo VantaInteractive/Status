@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 155,
     "timeDay": 200,
-    "timeWeek": 124,
+    "timeWeek": 133,
     "timeMonth": 138,
     "timeYear": 153,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "96.47%",
     "time": 211,
     "timeDay": 209,
-    "timeWeek": 169,
+    "timeWeek": 175,
     "timeMonth": 178,
     "timeYear": 220,
     "dailyMinutesDown": {
@@ -63,7 +63,7 @@
     "uptimeYear": "100.00%",
     "time": 173,
     "timeDay": 180,
-    "timeWeek": 145,
+    "timeWeek": 157,
     "timeMonth": 159,
     "timeYear": 169,
     "dailyMinutesDown": {}
@@ -81,7 +81,7 @@
     "uptimeYear": "99.94%",
     "time": 169,
     "timeDay": 140,
-    "timeWeek": 147,
+    "timeWeek": 158,
     "timeMonth": 177,
     "timeYear": 168,
     "dailyMinutesDown": {
@@ -101,7 +101,7 @@
     "uptimeYear": "100.00%",
     "time": 162,
     "timeDay": 145,
-    "timeWeek": 125,
+    "timeWeek": 135,
     "timeMonth": 150,
     "timeYear": 158,
     "dailyMinutesDown": {}
@@ -119,7 +119,7 @@
     "uptimeYear": "100.00%",
     "time": 158,
     "timeDay": 156,
-    "timeWeek": 143,
+    "timeWeek": 158,
     "timeMonth": 155,
     "timeYear": 158,
     "dailyMinutesDown": {}
@@ -137,7 +137,7 @@
     "uptimeYear": "99.98%",
     "time": 521,
     "timeDay": 543,
-    "timeWeek": 505,
+    "timeWeek": 509,
     "timeMonth": 602,
     "timeYear": 515,
     "dailyMinutesDown": {
@@ -157,7 +157,7 @@
     "uptimeYear": "100.00%",
     "time": 181,
     "timeDay": 213,
-    "timeWeek": 182,
+    "timeWeek": 197,
     "timeMonth": 188,
     "timeYear": 184,
     "dailyMinutesDown": {}
@@ -167,15 +167,15 @@
     "url": "https://immich.alextecplayz.com",
     "icon": "https://icons.duckduckgo.com/ip3/immich.alextecplayz.com.ico",
     "slug": "atp-immich",
-    "status": "up",
+    "status": "down",
     "uptime": "97.82%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.69%",
     "uptimeYear": "97.65%",
     "time": 571,
-    "timeDay": 801,
-    "timeWeek": 535,
+    "timeDay": 664,
+    "timeWeek": 552,
     "timeMonth": 528,
     "timeYear": 571,
     "dailyMinutesDown": {
@@ -202,7 +202,8 @@
       "2026-11-09": 456,
       "2026-11-10": 1282,
       "2026-11-28": 1039,
-      "2026-11-27": 411
+      "2026-11-27": 411,
+      "2026-12-18": 0
     }
   }
 ]
